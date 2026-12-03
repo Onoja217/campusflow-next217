@@ -2,13 +2,14 @@
 
 CampusFlow is a Python helpdesk ticket tracker with an interactive command-line interface (CLI) and a local browser dashboard. It supports validated ticket creation, automatic priority calculation, assignment, status changes, search and combined filters, workload reports, an unresolved-ticket priority queue, follow-up notes, and JSON persistence.
 
-## Current development and audit status (15 October 2026)
+## Current development and audit status (verified 3 December 2026)
 
 - **Issue #47 — follow-up notes and persistence safeguards:** merged through [PR #51](https://github.com/Onoja217/campusflow-next217/pull/51).
-- **Issue #48 — search, filters, reports, and CLI note integration:** implemented on [PR #50](https://github.com/Onoja217/campusflow-next217/pull/50). Its latest recorded PR-head CI run [#154](https://github.com/Onoja217/campusflow-next217/actions/runs/38744979052) passed **117 tests** on commit [`267a143a9787a7892d5c156c7f868fe35b8802a3`](https://github.com/Onoja217/campusflow-next217/commit/267a143a9787a7892d5c156c7f868fe35b8802a3). The PR description records a local run of 117 passing tests and a clean `git diff --check`; these are branch-specific results, not evidence that this work has merged to `main`.
-- **Review/merge status:** treat PR #50 as in progress until its current GitHub state confirms approval and merge. Do not describe Issue #48 as merged based only on green CI.
-- **Audit evidence:** see [`docs/baseline-check.md`](docs/baseline-check.md) for historical baseline and CI records, and [`docs/audit-evidence.md`](docs/audit-evidence.md) for the evidence boundaries and remaining audit actions.
-- **Manual demonstration:** the project owner has reported interactive CLI checks using sample tickets T001–T005, assignment, invalid-input handling, and the menu-output pause behavior. The evidence should be considered owner-reported unless accompanied by a dated transcript, screenshot, or reviewer observation in the repository.
+- **Issue #48 — search, filters, reports, and CLI note integration:** merged through [PR #50](https://github.com/Onoja217/campusflow-next217/pull/50) on 15 October 2026. The merge commit is [`7d9034dfa94e1b447428b602a4c3f5ec51680884`](https://github.com/Onoja217/campusflow-next217/commit/7d9034dfa94e1b447428b602a4c3f5ec51680884). The PR records 117 passing tests on its feature branch; that historical result is not the current main-branch test count.
+- **Latest recorded main CI:** [workflow run #158](https://github.com/Onoja217/campusflow-next217/actions/runs/39277351114) completed successfully on 19 October 2026 for main commit [`2582a3154ac4a490e12c7a42aaf7791728f6756c`](https://github.com/Onoja217/campusflow-next217/commit/2582a3154ac4a490e12c7a42aaf7791728f6756c). The unit-test job passed. This is the latest run returned by the repository's Actions run listing during this review; rerun CI after any code change.
+- **Review evidence:** PR #50's final recorded approval was submitted by `@Onoja217`, the repository owner. It is not independent peer/mentor approval. The earlier review comment also came from the owner. Do not describe this as an independent review.
+- **Audit evidence:** see [`docs/baseline-check.md`](docs/baseline-check.md) for historical baseline and CI records, and [`docs/audit-evidence.md`](docs/audit-evidence.md) for evidence boundaries and remaining audit actions.
+- **Manual demonstration:** the project owner has reported interactive CLI checks using sample tickets T001–T005, assignment, invalid-input handling, and the menu-output pause behavior. This remains owner-reported evidence unless accompanied by a dated transcript, screenshot, recording, or independent reviewer observation in the repository.
 
 ## Features
 
